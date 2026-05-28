@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1779978158 source:c:\users\student\desktop\rje\vjezba 11 zadatak1\main.cpp
+	<iostream>
+	<vector>
+	<algorithm>
+
